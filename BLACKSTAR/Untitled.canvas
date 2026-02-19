@@ -1,0 +1,30 @@
+{
+	"nodes":[
+		{"id":"eba1915cedad8b52","type":"text","text":"LINK DA BIO","x":-840,"y":64,"width":250,"height":60},
+		{"id":"f6c69d50d1cbfb05","type":"text","text":"INSTAGRAM","x":-645,"y":-80,"width":250,"height":60},
+		{"id":"a5ecb2b3343ebdf3","type":"text","text":"POSTS/STORYS","x":-560,"y":64,"width":250,"height":60},
+		{"id":"9c5417536b22d381","type":"text","text":"LANDINGPAGE VSL: isca de valor","x":-840,"y":180,"width":250,"height":55},
+		{"id":"4558467ef6ce9a01","type":"text","text":"MANYCHAT","x":-560,"y":180,"width":250,"height":60},
+		{"id":"41e9c66352b0e050","type":"text","text":"WHATSAPP","x":-840,"y":280,"width":250,"height":60},
+		{"id":"637faff8684f4f10","type":"text","text":"FLUXO DE MENSAGENS","x":-840,"y":400,"width":250,"height":60},
+		{"id":"b5dfc927c12019ea","x":-560,"y":280,"width":250,"height":60,"type":"text","text":"LANDINGPAGE VSL"},
+		{"id":"6a77192e78226af7","x":-840,"y":500,"width":250,"height":60,"type":"text","text":""},
+		{"id":"e22b112b9db7845e","x":-840,"y":600,"width":250,"height":60,"type":"text","text":"CONVERSÃO"},
+		{"id":"7848ada9b5bb6fcb","x":-560,"y":700,"width":250,"height":60,"type":"text","text":"CONVERSÃO"},
+		{"id":"94ba8c955d9ef45c","x":-560,"y":600,"width":250,"height":60,"type":"text","text":"REUNIÃO"},
+		{"id":"7c326f6ec7de3ced","x":-560,"y":500,"width":250,"height":60,"type":"text","text":"WHATSAPP"},
+		{"id":"b22d606ec400f41e","x":-560,"y":400,"width":250,"height":60,"type":"text","text":"FLUXO DE MENSAGENS"},
+		{"id":"48d115c7b33a595e","x":-620,"y":-240,"width":250,"height":60,"type":"text","text":""},
+		{"id":"d5a9d900760a3f9a","type":"text","text":"LANDIXSITE.IA","x":-220,"y":-380,"width":250,"height":60},
+		{"id":"57eca8d372bc8209","type":"text","text":"GOOGLE","x":-60,"y":-85,"width":250,"height":50},
+		{"id":"2f04c2284ad050d5","x":230,"y":-95,"width":250,"height":60,"type":"text","text":"LINKEDIN"},
+		{"id":"1bd2b7edff6529da","x":520,"y":-95,"width":250,"height":60,"type":"text","text":"FACEBOOK"},
+		{"id":"93aa764e7bb7fbac","x":230,"y":-240,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[
+		{"id":"3df957d96ed63da3","fromNode":"f6c69d50d1cbfb05","fromSide":"bottom","toNode":"eba1915cedad8b52","toSide":"top"},
+		{"id":"329027229019d66a","fromNode":"eba1915cedad8b52","fromSide":"bottom","toNode":"9c5417536b22d381","toSide":"top"},
+		{"id":"1cf475b0ed74030a","fromNode":"9c5417536b22d381","fromSide":"bottom","toNode":"41e9c66352b0e050","toSide":"top"},
+		{"id":"c4390b2cd277f186","fromNode":"41e9c66352b0e050","fromSide":"bottom","toNode":"637faff8684f4f10","toSide":"top"}
+	]
+}
